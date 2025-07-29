@@ -380,22 +380,14 @@ function openBloodModal(bloodType) {
 
   // Show the modal
   modal.style.display = "block";
-  document.body.style.overflow = "hidden"; // Prevent scrolling when modal is open
+  document.body.style.overflow = "hidden";
 }
 
 function closeBloodModal() {
   document.getElementById("bloodDonorModal").style.display = "none";
-  document.body.style.overflow = "auto"; // Re-enable scrolling
+  document.body.style.overflow = "auto"; 
 }
 
-// Optional: Close dropdown when clicking outside
-document.addEventListener("click", function (e) {
-  const toggle = document.getElementById("dropdownToggle");
-  const menu = document.getElementById("dropdownMenu");
-  if (!toggle.contains(e.target) && !menu.contains(e.target)) {
-    menu.classList.add("hidden");
-  }
-});
 
 // Dropdown
 function toggleDropdown() {
@@ -430,6 +422,15 @@ function toggleDropdown() {
     document.removeEventListener("scroll", closeOnScroll, true);
   }
 }
+
+//Close dropdown when clicking outside
+document.addEventListener("click", function (e) {
+  const toggle = document.getElementById("dropdownToggle");
+  const menu = document.getElementById("dropdownMenu");
+  if (!toggle.contains(e.target) && !menu.contains(e.target)) {
+    menu.classList.add("hidden");
+  }
+});
 
 // CGPA Calculator JavaScript
 function openCgpaModal() {
@@ -483,7 +484,7 @@ document.addEventListener("DOMContentLoaded", function () {
     courseNameInput.focus();
   });
 
-  // Update the courses list in the table
+  // Update the courses list 
   function updateCoursesList() {
     if (courses.length === 0) {
       noCourses.style.display = "block";
@@ -497,7 +498,7 @@ document.addEventListener("DOMContentLoaded", function () {
     courses.forEach((course, index) => {
       const row = document.createElement("tr");
 
-      // Determine grade class
+      // Determine grade 
       let gradeClass = "";
       if (course.gradeText === "A+") gradeClass = "grade-a-plus";
       else if (course.gradeText === "A") gradeClass = "grade-a";
