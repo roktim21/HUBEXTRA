@@ -413,19 +413,20 @@
                 >Semester</label
               >
               <select
+                id="select-department"
                 class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-gold bg-offwhite"
               >
-                <option>Computer Science & Engineering</option>
-                <option>Electrical & Electronics Engineering</option>
-                <option>Business Administration</option>
-                <option>Nutrition & Food Engineering</option>
-                <option>Pharmacy</option>
-                <option>English</option>
-                <option>Economics</option>
-                <option>Journalism & Media Studies</option>
-                <option>Political Science</option>
-                <option>Sociology</option>
-                <option>Law</option>
+                <option value="cse">Computer Science & Engineering</option>
+                <option value="eee">Electrical & Electronics Engineering</option>
+                <option value="ba">Business Administration</option>
+                <option value="nfe">Nutrition & Food Engineering</option>
+                <option value="pha">Pharmacy</option>
+                <option value="eng">English</option>
+                <option value="eco">Economics</option>
+                <option value="jms">Journalism & Media Studies</option>
+                <option value="psc">Political Science</option>
+                <option value="soc">Sociology</option>
+                <option value="law">Law</option>
               </select>
             </div>
 
@@ -434,16 +435,17 @@
                 >Semester</label
               >
               <select
+                id="select-semester"
                 class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-gold bg-offwhite"
               >
-                <option>1st Semester</option>
-                <option>2nd Semester</option>
-                <option>3rd Semester</option>
-                <option>4th Semester</option>
-                <option>5th Semester</option>
-                <option>6th Semester</option>
-                <option>7th Semester</option>
-                <option>8th Semester</option>
+                <option value="1">1st Semester</option>
+                <option value="2">2nd Semester</option>
+                <option value="3">3rd Semester</option>
+                <option value="4">4th Semester</option>
+                <option value="5">5th Semester</option>
+                <option value="6">6th Semester</option>
+                <option value="7">7th Semester</option>
+                <option value="8">8th Semester</option>
               </select>
             </div>
 
@@ -452,32 +454,36 @@
                 >Section</label
               >
               <select
+                id="select-section"
                 class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-gold bg-offwhite"
               >
-                <option>Section A</option>
-                <option>Section B</option>
-                <option>Section C</option>
-                <option>Section D</option>
+                <option value="a">Section A</option>
+                <option value="b">Section B</option>
+                <option value="c">Section C</option>
+                <option value="d">Section D</option>
               </select>
             </div>
 
             <div>
               <label class="block text-sm font-medium text-gray-700">Day</label>
               <select
+                id="select-day"
                 class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-gold bg-offwhite"
               >
-                <option>Saturday</option>
-                <option>Sunday</option>
-                <option>Monday</option>
-                <option>Tuesday</option>
-                <option>Wednesday</option>
-                <option>Thursday</option>
+                <option value="Saturday">Saturday</option>
+                <option value="Sunday">Sunday</option>
+                <option value="Monday">Monday</option>
+                <option value="Tuesday">Tuesday</option>
+                <option value="Wednesday">Wednesday</option>
+                <option value="Thursday">Thursday</option>
               </select>
             </div>
           </div>
 
           <div class="mt-auto pt-4">
             <button
+              type="button"
+              onclick="updateRoutineURL()"
               class="w-full bg-gold hover:bg-gold/80 text-charcoal font-medium py-2 px-4 rounded-md transition duration-300"
             >
               View Routine

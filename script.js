@@ -587,3 +587,42 @@ document.addEventListener("DOMContentLoaded", function () {
   // Initialize
   updateCoursesList();
 });
+
+// Update URL query parameter using the html select elements
+function getRoutineQueryParams() {
+  const department = document.getElementById("select-department").value;
+  const semester = document.getElementById("select-semester").value;
+  const section = document.getElementById("select-section").value;
+  const day = document.getElementById("select-day").value;
+
+  if (department && semester && section && day) {
+    return new URLSearchParams({
+      department: department.toLowerCase(),
+      semester,
+      section: section.toLowerCase(),
+      day: day.toLowerCase()
+    });
+  }
+
+  return null;
+}
+
+// Updates redirect link
+function updateRoutineURL() {
+  const params = getRoutineQueryParams();
+  if (params) {
+    window.location.href = `/routine?${params.toString()}`;
+  }
+}
+
+// Redirects to /routine/{query}
+function redirectToRoute() {
+  const params = getRoutineQueryParams();
+  if (params) {
+    const query = params.toString();
+    window.location.href = `/route/${encodeURIComponent(query)}`;
+  }
+}
+
+window.updateRoutineURL = updateRoutineURL;
+window.redirectToRoute = redirectToRoute;

@@ -1,0 +1,53 @@
+{
+  "name": "hubextra",
+  "version": "1.0.0",
+  "description": "student hub for varendra university",
+  "homepage": "https://roktim21.github.io/HUBEXTRA/",
+  "bugs": {
+    "url": "https://github.com/roktim21/HUBEXTRA/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/roktim21/HUBEXTRA.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "build": "webpack --mode production",
+    "start": "node server.js",
+    "tailwind:watch": "npx @tailwindcss/cli -i ./src/styles/tailwind.css -o ./dist/routine/styles.css --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "@tailwindcss/postcss": "^4.1.11",
+    "express": "^5.1.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^7.7.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.0",
+    "@babel/preset-env": "^7.28.0",
+    "@babel/preset-react": "^7.27.1",
+    "autoprefixer": "^10.4.21",
+    "babel-loader": "^10.0.0",
+    "concurrently": "^9.2.0",
+    "css-loader": "^7.1.2",
+    "gh-pages": "^6.3.0",
+    "html-webpack-plugin": "^5.6.3",
+    "nodemon": "^3.1.10",
+    "postcss": "^8.5.6",
+    "postcss-loader": "^8.1.1",
+    "style-loader": "^4.0.0",
+    "tailwindcss": "^4.1.11",
+    "webpack": "^5.101.0",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-middleware": "^7.4.2",
+    "webpack-dev-server": "^5.2.2",
+    "webpack-hot-middleware": "^2.26.1"
+  }
+}
